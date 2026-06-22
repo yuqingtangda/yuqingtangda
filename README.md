@@ -65,10 +65,10 @@
 
 ---
 
-### 📱 SNS 플랫폼 - 레드노트 기반 (개인 프로젝트)
+### 📱 SNS 플랫폼 - 핀터레스트(Pinterest) 기반 (개인 프로젝트)
 > React · Express · MySQL · AWS
 
-- 중국 SNS 레드노트(小红书)를 참고한 커뮤니티 SNS 서비스
+- 핀터레스트(Pinterest)를 참고한 커뮤니티 SNS 서비스
 - 프론트엔드 ~ 백엔드 API ~ DB ~ AWS 배포까지 풀사이클 개발
 
 ---
